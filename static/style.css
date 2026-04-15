@@ -1,0 +1,134 @@
+/* Reset */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Background Gradient */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background: linear-gradient(135deg, #5e4df7, #eb2574, #51e9a2);
+    background-size: 300% 300%;
+    animation: gradientMove 12s ease infinite;
+}
+
+/* Gradient animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Header */
+.container {
+    margin-top: 20px;
+}
+
+.heading_font {
+    color: #0a0a0a;
+    font-family: 'Pacifico', cursive;
+    font-size: 36px;
+}
+
+/* Description */
+.description p {
+    color: #000000;
+    font-style: italic;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Glass Card */
+.ml-container {
+    margin-top: 30px;
+    padding: 30px;
+    width: 380px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+
+    color: rgb(5, 5, 5);
+}
+
+/* Input fields */
+.form-input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+
+    border: none;
+    border-radius: 10px;
+    outline: none;
+
+    background: rgba(255,255,255,0.2);
+    color: rgb(6, 6, 6);
+    font-size: 14px;
+}
+
+.form-input::placeholder {
+    color: #0e0e0e;
+}
+
+/* Button */
+.my-cta-button {
+    margin-top: 15px;
+    padding: 12px 30px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: linear-gradient(45deg, #51e9a2, #5e4df7);
+    color: rgb(6, 6, 6);
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.my-cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.my-cta-button:active {
+    transform: scale(0.98);
+}
+
+/* Result Box */
+.result-box {
+    margin-top: 20px;
+    padding: 15px;
+
+    background: rgba(255,255,255,0.2);
+    border-radius: 12px;
+
+    font-size: 18px;
+    font-weight: bold;
+    color: #000000;
+
+    backdrop-filter: blur(8px);
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
